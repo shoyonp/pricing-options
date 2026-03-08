@@ -1,0 +1,45 @@
+[
+  {
+    "id": 1,
+    "name": "Basic",
+    "price": 29,
+    "period": "month",
+    "description": "Perfect for getting started",
+    "features": [
+      "Access to gym during peak hours",
+      "Use of cardio equipment",
+      "Basic locker facility",
+      "Email support"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Standard",
+    "price": 49,
+    "period": "month",
+    "description": "Most popular choice",
+    "features": [
+      "24/7 gym access",
+      "All cardio and weight equipment",
+      "Free locker and towel service",
+      "Group fitness classes",
+      "Priority customer support"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Premium",
+    "price": 79,
+    "period": "month",
+    "description": "Complete fitness experience",
+    "features": [
+      "24/7 unlimited access",
+      "All equipment access",
+      "Personal trainer sessions (2/month)",
+      "Unlimited group classes",
+      "Sauna and steam room access",
+      "Nutrition consultation",
+      "VIP support"
+    ]
+  }
+]
