@@ -3,6 +3,7 @@ import "./App.css";
 import DaisyNav from "./components/DaisyNav/DaisyNav";
 import Navbar from "./components/Navbar/Navbar";
 import PricingOptions from "./PricingOptions/PricingOptions";
+import ResultsCharts from "./components/ResultsChart/ResultsCharts";
 
 const pricingPromise = fetch("pricingData.json").then((res) => res.json());
 
@@ -20,6 +21,9 @@ function App() {
       >
         <PricingOptions pricingPromise={pricingPromise} />
       </Suspense>
+      <div className="my-10">
+        <ResultsCharts/>
+      </div>
     </>
   );
 }

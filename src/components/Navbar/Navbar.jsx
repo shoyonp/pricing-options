@@ -13,7 +13,7 @@ const Navbar = () => {
   const links = navItems.map((route) => (
     <li
       key={route.id}
-      className="lg:mr-6 px-4 cursor-pointer hover:text-blue-400 transition-colors text-white"
+      className="lg:mr-6 px-4 cursor-pointer hover:text-blue-200 transition-colors text-white"
     >
       <a href={route.path} className="text-sm font-medium">
         {route.name}
